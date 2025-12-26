@@ -1,0 +1,5 @@
+date,type,amount,category,base_budget,note
+2024-01-15,income,5000,salary,5000,January salary
+2024-01-20,expense,1500,rent,1500,January rent
+2024-01-22,expense,200,groceries,300,Weekly groceries
+2024-02-15,income,5000,salary,5000,February salary
